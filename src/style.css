@@ -322,7 +322,7 @@ h1 em {
 }
 .tone img {
   width: 100%;
-  aspect-ratio: 2522/3023;
+  aspect-ratio: 1;
 }
 .lighting,
 .mesh {

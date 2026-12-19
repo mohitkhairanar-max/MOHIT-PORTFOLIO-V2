@@ -24,6 +24,7 @@ import "@fontsource-variable/space-grotesk";
 import "@fontsource/jetbrains-mono/latin-400.css";
 import "lenis/dist/lenis.css";
 import "./style.css";
+import "./hero-layout.css";
 const Portrait = lazy(() => import("./Portrait"));
 const Lab = lazy(() => import("./Lab"));
 const nav = ["Home", "Work", "About", "Playground", "Contact"];

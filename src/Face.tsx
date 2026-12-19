@@ -49,7 +49,7 @@ function Surface({ target }: Props) {
       const depth = Math.max(0, 0.016 - z);
       const edge = Math.max(
         0,
-        1 - Math.pow((a - 0.471) / 0.145, 2) - Math.pow((b - 0.326) / 0.129, 2),
+        1 - Math.pow((a - 0.499) / 0.168, 2) - Math.pow((b - 0.404) / 0.165, 2),
       );
       const up = upper.indexOf(i),
         down = lower.indexOf(i);
