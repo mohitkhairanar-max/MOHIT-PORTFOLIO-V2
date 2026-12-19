@@ -6,7 +6,7 @@ React and TypeScript portfolio with a photo-based 3D face surface, interactive s
 
 ## Local development
 
-Use Node 24. Run `npm ci` followed by `npm run dev`. Run `npm run build` before `npm run preview` or `npm test`. The Playwright tests expect Google Chrome and start a preview server on port 4199.
+Use Node 24. Run `npm ci` followed by `npm run dev`. Run `npm run build` before `npm run preview` or `npm test`. The Playwright tests expect Google Chrome and start a preview server on port 4201.
 
 ## Maintenance
 
