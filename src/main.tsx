@@ -445,22 +445,11 @@ function Contact() {
   );
 }
 function App() {
-  const [ready, set] = useState(false),
-    [loadLab, enable] = useState(false);
+  const [ready, set] = useState(false);
   useEffect(() => {
-    const io = new IntersectionObserver(
-      ([e]) => {
-        if (e.isIntersecting) {
-          enable(true);
-          io.disconnect();
-        }
-      },
-      { rootMargin: "600px" },
-    );
-    io.observe(document.querySelector("#playground")!);
     const timer = setTimeout(() => set(true), 1800);
     document.fonts.ready.then(() => set(true));
-    if (reduced) return () => io.disconnect();
+    if (reduced) return () => clearTimeout(timer);
     const appear = new IntersectionObserver((entries) => {
       for (const e of entries)
         if (e.isIntersecting) {
@@ -506,7 +495,6 @@ function App() {
     });
     return () => {
       clearTimeout(timer);
-      io.disconnect();
       lenis.destroy();
       appear.disconnect();
       removeEventListener("pointermove", follow);
@@ -527,11 +515,9 @@ function App() {
           <h2>
             Playground<em>.</em>
           </h2>
-          {loadLab && (
-            <Suspense fallback={<p>Loading playground…</p>}>
-              <Lab />
-            </Suspense>
-          )}
+          <Suspense fallback={<p>Loading playground…</p>}>
+            <Lab />
+          </Suspense>
         </section>
         <Contact />
       </main>
