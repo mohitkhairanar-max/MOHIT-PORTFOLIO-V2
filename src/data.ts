@@ -32,6 +32,7 @@ export const projects = [
   {
     name: "SmartVision Lite",
     repo: "SmartVision-Lite",
+    demo: "https://mohitkhairanar-max.github.io/SmartVision-Lite/demo/",
     category: "Computer vision",
     summary:
       "Object detection across photos, video files and a live webcam feed.",

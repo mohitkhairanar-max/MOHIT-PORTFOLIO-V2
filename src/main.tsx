@@ -292,6 +292,11 @@ function Work() {
             </small>
             <h3>{q.name}</h3>
             <p>{q.summary}</p>
+            {q.repo === "SmartVision-Lite" && (
+              <a className="pill primary" style={{ marginBottom: 12 }} href={q.demo}>
+                Live Demo <ArrowUpRight size={17} />
+              </a>
+            )}
             <button
               className="pill outline"
               onClick={() => {
